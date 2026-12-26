@@ -22,6 +22,7 @@ The goal of these projects is to take the most common complaints of a game and s
   CAMERA (TILT, DIORAMA, LOW, FAR, HERO). Squares in front of a wall that the game counts as wall lie in the wall's
   shadow, with a faint hatch, so they don't look like somewhere to walk. Off at first.
 
+<img width="540" height="604" alt="01 The Battlefield Now in 3D" src="https://github.com/user-attachments/assets/90442f1c-00f0-4bd0-819b-59a005d2de14" />
 
 
 - **The whole battlefield (MAP):** the entire map, live, with every unit on it, even far off screen, and a white box
@@ -29,50 +30,59 @@ The goal of these projects is to take the most common complaints of a game and s
   Tap any unit for its card beside the map (under it on a tall screen), and tap the card for its sheet. ZOOM shows the
   map larger, following the game's camera; WHOLE brings all of it back.
 
+<img width="540" height="604" alt="02 Danger Zones at a Tap" src="https://github.com/user-attachments/assets/43c574dd-1b7a-440b-a99e-23143190170e" />
 
 
 - **Battles in 3D (BATTLES IN 3D):** fights play on a 3D stage, filmed from the side you turned the map to, with the map
   dimmed behind them. Spells light up the whole view. Level-ups stay on the stage too, and so do promotions, from choosing
   the class to its new weapon.
 
+<img width="540" height="604" alt="03 Fights on a 3D Stage" src="https://github.com/user-attachments/assets/edac8b56-9441-4c9d-b129-969a988524d2" />
 
 
 - **Fights on the Link screen (BATTLE SCREEN):** when a fight starts, the Link screen shows both fighters with HP,
   weapons, hit, damage and crit, then each blow as it lands and what a level-up raised. It never shows a result before
   the game does.
 
+<img width="540" height="604" alt="04 Level Up on Both Screens" src="https://github.com/user-attachments/assets/498bad31-99fa-4629-9843-1283231416fd" />
 
 
 - **Light, lava and water (HD-2D EFFECTS):** lava glows and flows and lights the rock beside it, and water moves, with
   foam along the shore and the board reflected in it. Sunlight and shadows, fog, bloom, soft focus, particles, and colour
   and vignette go over the 3D view, each with its own switch (CHOOSE EFFECTS).
 
+<img width="540" height="604" alt="05 Lava Glows and Water Moves" src="https://github.com/user-attachments/assets/c43f13fb-c657-4d1c-bf68-a261cf4a0ef9" />
 
 
 - **Every unit's sheet and growth rates (UNITS):** allies, enemies and others, with level and HP. Tap one for its
   portrait, stats with their caps, attack, hit, avoid and crit, items, weapon ranks and supports. On your own units,
   GROWTHS swaps the stats for each one's growth rates, as bars, and stays on as the arrows take you to the next unit.
 
+<img width="540" height="604" alt="06 Every Unit&#39;s Growth Rates" src="https://github.com/user-attachments/assets/cc3c0675-cc91-414a-b2f2-147b60be73a5" />
 
 
 - **The convoy (CONVOY):** everything in it, with a filter for each kind of weapon, or PARTY for what each unit
   carries. Tap an item for its numbers and the game's own description.
 
+<img width="540" height="604" alt="07 Convoy and Party" src="https://github.com/user-attachments/assets/7936de7f-9ef1-4785-9130-3311013e5f32" />
 
 
 - **The log (LOG):** DIALOGUE writes each scene down as it's said, with the speakers' portraits. SUPPORTS shows every
   pair's progress and who's ready to talk (only units already in your army). RECORDS has play time, each unit's battles,
   wins and EXP, and each chapter's turns. FIGHTS lists your past fights blow by blow.
 
+<img width="540" height="604" alt="08 Story and Supports in the Log" src="https://github.com/user-attachments/assets/26e82ad7-2626-47ef-9acb-21ab237f437e" />
 
 
 - **Rewind (REWIND):** hold L3 and X to go back, up to about eight minutes of play.
 
+<img width="540" height="604" alt="09 Rewind Any Mistake" src="https://github.com/user-attachments/assets/138d084c-de8f-4b2c-b51d-f4d97f872829" />
 
 
 - **One screen (SINGLE SCREEN):** the game fills the screen and the Link screen slides in over it as a panel. With
   SCREEN LAYOUT on AUTO, the app picks this by itself on a one-screen device.
 
+<img width="540" height="604" alt="10 One Screen, the Link Slides In" src="https://github.com/user-attachments/assets/a25692d1-38a0-4b98-abd5-4b0b40ac112f" />
 
 
 - **End report:** when the credits roll, the Link screen shows your play time, mode, chapters, turns, battles, wins,
@@ -80,6 +90,7 @@ The goal of these projects is to take the most common complaints of a game and s
   LOG > RECORDS and under SIGNED CARDS (the pause menu, and the launcher's SETTINGS). On one screen, once it's saved, the
   card shrinks to a small box beside the credits; tap it for the whole card.
 
+<img width="540" height="604" alt="11 Finish It and Sign Your Run" src="https://github.com/user-attachments/assets/9146428c-752e-4551-b0b9-762ecd2f7bab" />
 
 
 - **Save states (SAVE STATES):** four slots, each with a picture and the time, plus a quick save and CONTINUE.
