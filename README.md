@@ -279,6 +279,7 @@ start to save a crash report next to your ROM (`Fire Emblem Dual crash <date>.tx
 the device, the settings, what the app was doing and the error, never your passwords, account names or saves.
 
 ## Source and licence
+Fire Emblem Dual is free software under the GNU General Public License, version 3 (`LICENSE`).
 Fire Emblem Dual is built on mGBA, under the Mozilla Public License 2.0. The source for this version is
 `Fire.Emblem.Dual.0.90.source.zip`, beside the APK; its `README.md` says how to build it.
 
