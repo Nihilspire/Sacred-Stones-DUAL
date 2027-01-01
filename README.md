@@ -1,4 +1,4 @@
-# Fire Emblem Dual 0.90 - Initial Release
+# Fire Emblem Dual 0.91 - Hotfix
 
 A mod for *Fire Emblem: The Sacred Stones* (Game Boy Advance, Europe or North America) on two screens: the game on the main
 screen, with its battlefield in real 3D if you like, and a companion page (the Link screen) on the other. The Link
@@ -97,7 +97,6 @@ The goal of these projects is to take the most common complaints of a game and s
 
 
 - **Save states (SAVE STATES):** four slots, each with a picture and the time, plus a quick save and CONTINUE.
-- **No slowdown (NO SLOWDOWN):** full speed where the GBA slowed down.
 - **Fast forward:** let go of L3 on its own, or press L3 + R1; again for normal speed.
 - **Your own buttons (CONTROLLER BUTTONS):** every function on any button, plus combos with one COMBO KEY.
 - **Saves in and out (SAVE FILE):** bring in a save from RetroArch or another emulator, or take yours out.
@@ -128,7 +127,7 @@ The goal of these projects is to take the most common complaints of a game and s
   second), then records the title theme in the background. Your save isn't touched.
 
 ## Install
-1. Download `Fire.Emblem.Dual.0.90.apk` from the Assets of the latest release: <https://github.com/Nihilspire/Sacred-Stones-DUAL/releases/latest>
+1. Download `Fire.Emblem.Dual.0.91.apk` from the Assets of the latest release: <https://github.com/Nihilspire/Sacred-Stones-DUAL/releases/latest>
 2. Open it on the device. The first time, Android asks you to allow installs from the app you opened it with (your
    browser or file manager).
 3. Start **Fire Emblem Dual** and choose **PICK ROM**, then pick your game file. The app keeps its own copy, so the file
@@ -214,7 +213,7 @@ takes over the whole Link screen and goes away by itself after the fight, or whe
 - **PICTURE > 3D BATTLEFIELD:** 3D ON GAME SCREEN (OFF), CAMERA (TILT; DIORAMA, LOW, FAR, HERO), BATTLES IN 3D (ON),
   FRAME THE 3:2 PICTURE (OFF), HD-2D EFFECTS (ON), and under CHOOSE EFFECTS, each ON: SUNLIGHT AND SHADOWS, FOG, BLOOM,
   SOFT FOCUS, PARTICLES, COLOUR AND VIGNETTE, and WATER AND LAVA (FULL; NO REFLECTIONS or OFF).
-- **GAMEPLAY:** NO SLOWDOWN (ON), REWIND (ON), GAME SOUND (ON), MENU MUSIC (TITLE THEME), TOUCH PAD (AUTO), PAD OPACITY
+- **GAMEPLAY:** REWIND (ON), GAME SOUND (ON), MENU MUSIC (TITLE THEME), TOUCH PAD (AUTO), PAD OPACITY
   (70%).
 - **LINK PANEL:** LINK PANEL (ON), SPLIT (AUTO), HINGE GAP (with a split), SWAP SCREENS (OFF), LINK SIDE PANEL (OFF),
   SECOND DISPLAY (ON).
@@ -264,6 +263,8 @@ says what the one under the cursor does.
   each save state. An unlock made offline still shows, and is sent when the connection comes back.
 
 ## Known issues
+- **Crashes in some fights:** a player reported them on 0.90, in certain fights and arena matches. They haven't been
+  reproduced yet, so they may still be there. If it happens to you, please send the crash report (see the end of this list).
 - **3D speed:** played with HD-2D EFFECTS on only on the Retroid Pocket Duo, and not measured on any handheld weaker. If play
   feels slow on yours, set WATER AND LAVA to NO REFLECTIONS first, then turn HD-2D EFFECTS off.
 - **3D view:** a wall stands from where its top meets its face, so in 3D it covers fewer squares than its flat picture
@@ -284,11 +285,11 @@ the device, the settings, what the app was doing and the error, never your passw
 ## Source and licence
 Fire Emblem Dual is free software under the GNU General Public License, version 3 (`LICENSE`).
 Fire Emblem Dual is built on mGBA, under the Mozilla Public License 2.0. The source for this version is
-`Fire.Emblem.Dual.0.90.source.zip`, beside the APK; its `README.md` says how to build it.
+`Fire.Emblem.Dual.0.91.source.zip`, beside the APK; its `README.md` says how to build it.
 
 ## Credits
 - **Emulation:** mGBA by Vicki Pfau (endrift) and contributors, libretro port (MPL-2.0,
-  <https://github.com/libretro/mgba>), with this project's patch for NO SLOWDOWN.
+  <https://github.com/libretro/mgba>), with a small patch of this project's.
 - **Link screen, 3D battlefield and RAM map:** this project's own work from the game's ROM and RAM.
 - **Decompilation:** the fireemblem8u project (<https://github.com/FireEmblemUniverse/fireemblem8u>), read for the
   names and layout of the game's memory. None of its code is in the app.
