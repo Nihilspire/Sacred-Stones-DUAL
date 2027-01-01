@@ -6,6 +6,9 @@ screen shows the whole battlefield at once with every enemy's reach, every unit'
 log of the story and your supports, and each fight blow by blow as it happens. Mainly for dual-screen handhelds, but it
 works on single-screen ones too, with the Link screen as a slide-out panel.
 
+<img width="1280" height="640" alt="social-preview" src="https://github.com/user-attachments/assets/5e7ee69a-5c4a-4e7b-8050-8e2882d7b48e" />
+
+
 ## AI assisted?
 - Feel free to skip if you feel strongly about the topic. Initial RAM mapping and code was done with assistance of
   Claude's `Opus 5.5` and `Opus 5.6` models. Code is open source so feel free to human it up if you want to.
